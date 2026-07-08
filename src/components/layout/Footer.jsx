@@ -2,8 +2,9 @@ import React from "react";
 import { Link } from "react-router-dom";
 import { MapPin, Mail, Phone, Globe, ArrowUpRight } from "lucide-react";
 
-const LOGO_URL =
-  "https://media.base44.com/images/public/user_6a0593dd829610a73a75c856/1fd4f7f07_Gemini_Generated_Image_ho6yciho6yciho6y-2.png";
+import logoImg from "../../assets/1fd4f7f07_Gemini_Generated_Image_ho6yciho6yciho6y-2.png";
+
+const LOGO_URL = logoImg;
 
 const quickLinks = [
   { label: "Home", path: "/" },

@@ -16,9 +16,9 @@ import {
 } from "@/components/ui/select";
 import { Label } from "@/components/ui/label";
 import { toast } from "sonner";
+import contactHeroImg from "../assets/80517acb5_generated_5e638ed8.png";
 
-const CONTACT_HERO =
-  "https://media.base44.com/images/public/6a0596407a210ecc0a92a916/80517acb5_generated_5e638ed8.png";
+const CONTACT_HERO = contactHeroImg;
 
 const departmentLabels = {
   sales: "Sales Team",

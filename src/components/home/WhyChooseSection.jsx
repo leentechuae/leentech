@@ -3,8 +3,9 @@ import { Check } from "lucide-react";
 import SectionReveal from "../shared/SectionReveal";
 import { motion } from "framer-motion";
 
-const IMG =
-  "https://media.base44.com/images/public/6a0596407a210ecc0a92a916/ccd56ea39_generated_3f19a73f.png";
+import whyChooseImg from "../../assets/ccd56ea39_generated_3f19a73f.png";
+
+const IMG = whyChooseImg;
 
 const reasons = [
   "End-to-end project delivery from concept to handover",

@@ -24,16 +24,22 @@ import {
 import PageHero from "../components/shared/PageHero";
 import SectionReveal from "../components/shared/SectionReveal";
 import GlassCard from "../components/shared/GlassCard";
+import heroImg from "../assets/4d91a926e_generated_02b80706.png";
+import interiorImg from "../assets/3c9af91e6_generated_d6a8fd6a.png";
+import ffeImg from "../assets/1fbfe74ab_generated_20c84387.png";
+import turnkeyImg from "../assets/ccd56ea39_generated_3f19a73f.png";
+import fitoutImg from "../assets/bda08084b_generated_3d5d93a7.png";
+import pmImg from "../assets/ccfc911b8_generated_9e2a6a03.png";
+import maintenanceImg from "../assets/cffb4498c_generated_664e37e0.png";
+import hvacImg from "../assets/caabc1d0b_generated_7de9149f.png";
 
-const SERVICES_HERO =
-  "https://media.base44.com/images/public/6a0596407a210ecc0a92a916/4d91a926e_generated_02b80706.png";
+const SERVICES_HERO = heroImg;
 
 const mainServices = [
   {
     icon: Paintbrush,
     title: "Interior Design",
-    image:
-      "https://media.base44.com/images/public/6a0596407a210ecc0a92a916/3c9af91e6_generated_d6a8fd6a.png",
+    image: interiorImg,
     desc: "Our award-caliber interior design team creates bespoke environments that reflect your brand identity and elevate occupant experience. From concept mood boards to detailed 3D visualization, we craft spaces that are as functional as they are beautiful.",
     features: [
       "Space Planning & Optimization",
@@ -46,8 +52,7 @@ const mainServices = [
   {
     icon: Sofa,
     title: "FFE Solutions",
-    image:
-      "https://media.base44.com/images/public/6a0596407a210ecc0a92a916/1fbfe74ab_generated_20c84387.png",
+    image: ffeImg,
     desc: "Comprehensive Furniture, Fixtures & Equipment solutions encompassing procurement, logistics, installation, and asset management. We source premium products from global manufacturers to furnish spaces that meet the highest standards.",
     features: [
       "Global Sourcing & Procurement",
@@ -60,8 +65,7 @@ const mainServices = [
   {
     icon: Building2,
     title: "Turnkey Solutions",
-    image:
-      "https://media.base44.com/images/public/6a0596407a210ecc0a92a916/ccd56ea39_generated_3f19a73f.png",
+    image: turnkeyImg,
     desc: "End-to-end project delivery where Leentec manages every aspect — from initial design and engineering through construction, fit-out, and final handover. One point of contact, complete accountability, and seamless execution.",
     features: [
       "Single Point Accountability",
@@ -74,8 +78,7 @@ const mainServices = [
   {
     icon: HardHat,
     title: "Fitout Services",
-    image:
-      "https://media.base44.com/images/public/6a0596407a210ecc0a92a916/bda08084b_generated_3d5d93a7.png",
+    image: fitoutImg,
     desc: "Premium commercial, retail, and hospitality fit-out solutions tailored to your brand. Our experienced teams deliver shell-and-core to Category A and B fit-outs with precision and craftsmanship.",
     features: [
       "Shell & Core Works",
@@ -88,8 +91,7 @@ const mainServices = [
   {
     icon: ClipboardCheck,
     title: "Project Management",
-    image:
-      "https://media.base44.com/images/public/6a0596407a210ecc0a92a916/ccfc911b8_generated_9e2a6a03.png",
+    image: pmImg,
     desc: "Expert project oversight ensuring that your projects are delivered on time, within budget, and to the highest quality standards. Our PMP-certified project managers bring discipline and transparency to every engagement.",
     features: [
       "Cost Management",
@@ -102,8 +104,7 @@ const mainServices = [
   {
     icon: Wrench,
     title: "Maintenance Services",
-    image:
-      "https://media.base44.com/images/public/6a0596407a210ecc0a92a916/cffb4498c_generated_664e37e0.png",
+    image: maintenanceImg,
     desc: "Comprehensive preventive and corrective maintenance programs designed to protect your investment and ensure optimal building performance year-round.",
     features: [
       "Preventive Maintenance",
@@ -116,8 +117,7 @@ const mainServices = [
   {
     icon: Snowflake,
     title: "HVAC / AC Solutions",
-    image:
-      "https://media.base44.com/images/public/6a0596407a210ecc0a92a916/caabc1d0b_generated_7de9149f.png",
+    image: hvacImg,
     desc: "Advanced heating, ventilation, air conditioning, and air filtration systems designed for the UAE climate. We deliver energy-efficient solutions that ensure optimal indoor air quality and occupant comfort.",
     features: [
       "System Design & Engineering",

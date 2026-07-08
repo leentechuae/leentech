@@ -12,11 +12,11 @@ import PageHero from "../components/shared/PageHero";
 import SectionReveal from "../components/shared/SectionReveal";
 import GlassCard from "../components/shared/GlassCard";
 import AnimatedCounter from "../components/shared/AnimatedCounter";
+import aboutHeroImg from "../assets/beda0d3c5_generated_b1016b8d.png";
+import valuesBgImg from "../assets/6ce65ba05_generated_092b8377.png";
 
-const ABOUT_HERO =
-  "https://media.base44.com/images/public/6a0596407a210ecc0a92a916/beda0d3c5_generated_b1016b8d.png";
-const VALUES_BG =
-  "https://media.base44.com/images/public/6a0596407a210ecc0a92a916/6ce65ba05_generated_092b8377.png";
+const ABOUT_HERO = aboutHeroImg;
+const VALUES_BG = valuesBgImg;
 
 const coreValues = [
   {

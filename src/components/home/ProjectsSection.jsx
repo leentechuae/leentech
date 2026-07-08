@@ -2,25 +2,25 @@ import React from "react";
 import { motion } from "framer-motion";
 import SectionReveal from "../shared/SectionReveal";
 import { ArrowUpRight } from "lucide-react";
+import project1Img from "../../assets/d6aa61db1_generated_35e26bc2.png";
+import project2Img from "../../assets/2824c1de9_generated_492e6ab6.png";
+import project3Img from "../../assets/971aba2f6_generated_9bdc6741.png";
 
 const projects = [
   {
     title: "Luxury Residential Tower",
     category: "Interior Design",
-    image:
-      "https://media.base44.com/images/public/6a0596407a210ecc0a92a916/d6aa61db1_generated_35e26bc2.png",
+    image: project1Img,
   },
   {
     title: "Five-Star Hotel Lobby",
     category: "Turnkey Solutions",
-    image:
-      "https://media.base44.com/images/public/6a0596407a210ecc0a92a916/2824c1de9_generated_492e6ab6.png",
+    image: project2Img,
   },
   {
     title: "Premium Retail Space",
     category: "Fitout Services",
-    image:
-      "https://media.base44.com/images/public/6a0596407a210ecc0a92a916/971aba2f6_generated_9bdc6741.png",
+    image: project3Img,
   },
 ];
 

@@ -4,9 +4,9 @@ import PageHero from "../components/shared/PageHero";
 import SectionReveal from "../components/shared/SectionReveal";
 import GlassCard from "../components/shared/GlassCard";
 import OpenPositions from "../components/careers/OpenPositions";
+import careersHeroImg from "../assets/beda0d3c5_generated_b1016b8d.png";
 
-const CAREERS_HERO =
-  "https://media.base44.com/images/public/6a0596407a210ecc0a92a916/beda0d3c5_generated_b1016b8d.png";
+const CAREERS_HERO = careersHeroImg;
 
 const whyJoinUs = [
   {

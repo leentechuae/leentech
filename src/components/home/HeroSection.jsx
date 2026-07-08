@@ -2,9 +2,9 @@ import React from "react";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { ArrowRight, Play } from "lucide-react";
+import heroImg from "../../assets/f3853f822_generated_78d86dc2.png";
 
-const HERO_IMG =
-  "https://media.base44.com/images/public/6a0596407a210ecc0a92a916/f3853f822_generated_78d86dc2.png";
+const HERO_IMG = heroImg;
 
 export default function HeroSection() {
   return (
