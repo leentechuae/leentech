@@ -2,9 +2,9 @@ import React from "react";
 import { motion } from "framer-motion";
 import SectionReveal from "../shared/SectionReveal";
 import { ArrowUpRight } from "lucide-react";
-import project1Img from "../../assets/d6aa61db1_generated_35e26bc2.png";
-import project2Img from "../../assets/2824c1de9_generated_492e6ab6.png";
-import project3Img from "../../assets/971aba2f6_generated_9bdc6741.png";
+import project1Img from "../../assets/d6aa61db1_generated_35e26bc2.webp";
+import project2Img from "../../assets/2824c1de9_generated_492e6ab6.webp";
+import project3Img from "../../assets/971aba2f6_generated_9bdc6741.webp";
 
 const projects = [
   {

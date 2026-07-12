@@ -2,7 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { ArrowRight, Play } from "lucide-react";
-import heroImg from "../../assets/f3853f822_generated_78d86dc2.png";
+import heroImg from "../../assets/f3853f822_generated_78d86dc2.webp";
 
 const HERO_IMG = heroImg;
 

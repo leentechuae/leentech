@@ -3,7 +3,7 @@ import { Check } from "lucide-react";
 import SectionReveal from "../shared/SectionReveal";
 import { motion } from "framer-motion";
 
-import whyChooseImg from "../../assets/ccd56ea39_generated_3f19a73f.png";
+import whyChooseImg from "../../assets/ccd56ea39_generated_3f19a73f.webp";
 
 const IMG = whyChooseImg;
 

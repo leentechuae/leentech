@@ -12,8 +12,8 @@ import PageHero from "../components/shared/PageHero";
 import SectionReveal from "../components/shared/SectionReveal";
 import GlassCard from "../components/shared/GlassCard";
 import AnimatedCounter from "../components/shared/AnimatedCounter";
-import aboutHeroImg from "../assets/beda0d3c5_generated_b1016b8d.png";
-import valuesBgImg from "../assets/6ce65ba05_generated_092b8377.png";
+import aboutHeroImg from "../assets/beda0d3c5_generated_b1016b8d.webp";
+import valuesBgImg from "../assets/6ce65ba05_generated_092b8377.webp";
 
 const ABOUT_HERO = aboutHeroImg;
 const VALUES_BG = valuesBgImg;

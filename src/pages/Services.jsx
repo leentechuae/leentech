@@ -24,14 +24,14 @@ import {
 import PageHero from "../components/shared/PageHero";
 import SectionReveal from "../components/shared/SectionReveal";
 import GlassCard from "../components/shared/GlassCard";
-import heroImg from "../assets/4d91a926e_generated_02b80706.png";
-import interiorImg from "../assets/3c9af91e6_generated_d6a8fd6a.png";
-import ffeImg from "../assets/1fbfe74ab_generated_20c84387.png";
-import turnkeyImg from "../assets/ccd56ea39_generated_3f19a73f.png";
-import fitoutImg from "../assets/bda08084b_generated_3d5d93a7.png";
-import pmImg from "../assets/ccfc911b8_generated_9e2a6a03.png";
-import maintenanceImg from "../assets/cffb4498c_generated_664e37e0.png";
-import hvacImg from "../assets/caabc1d0b_generated_7de9149f.png";
+import heroImg from "../assets/4d91a926e_generated_02b80706.webp";
+import interiorImg from "../assets/3c9af91e6_generated_d6a8fd6a.webp";
+import ffeImg from "../assets/1fbfe74ab_generated_20c84387.webp";
+import turnkeyImg from "../assets/ccd56ea39_generated_3f19a73f.webp";
+import fitoutImg from "../assets/bda08084b_generated_3d5d93a7.webp";
+import pmImg from "../assets/ccfc911b8_generated_9e2a6a03.webp";
+import maintenanceImg from "../assets/cffb4498c_generated_664e37e0.webp";
+import hvacImg from "../assets/caabc1d0b_generated_7de9149f.webp";
 
 const SERVICES_HERO = heroImg;
 

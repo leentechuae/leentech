@@ -16,7 +16,7 @@ import {
 } from "@/components/ui/select";
 import { Label } from "@/components/ui/label";
 import { toast } from "sonner";
-import contactHeroImg from "../assets/80517acb5_generated_5e638ed8.png";
+import contactHeroImg from "../assets/80517acb5_generated_5e638ed8.webp";
 
 const CONTACT_HERO = contactHeroImg;
 
