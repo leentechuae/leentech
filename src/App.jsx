@@ -33,35 +33,7 @@ import AdminJobForm from "./pages/admin/AdminJobForm";
 import AdminApplicationsList from "./pages/admin/AdminApplicationsList";
 
 function App() {
-  return (
-    <QueryClientProvider client={queryClientInstance}>
-      <Router>
-        <ScrollToTop />
-        <Routes>
-          <Route element={<AppLayout />}>
-            <Route path="/" element={<Home />} />
-            <Route path="/about" element={<About />} />
-            <Route path="/services" element={<Services />} />
-            <Route path="/contact" element={<Contact />} />
-            <Route path="/careers" element={<Careers />} />
-            <Route path="*" element={<PageNotFound />} />
-          </Route>
-
-          <Route path="/admin/login" element={<AdminLogin />} />
-          <Route element={<RequireAuth />}>
-            <Route path="/admin" element={<AdminLayout />}>
-              <Route index element={<Navigate to="jobs" replace />} />
-              <Route path="jobs" element={<AdminJobsList />} />
-              <Route path="jobs/new" element={<AdminJobForm />} />
-              <Route path="jobs/:id/edit" element={<AdminJobForm />} />
-              <Route path="applications" element={<AdminApplicationsList />} />
-            </Route>
-          </Route>
-        </Routes>
-      </Router>
-      <Toaster richColors />
-    </QueryClientProvider>
-  );
+  return <div style={{ minHeight: "100vh", background: "#fff" }} />;
 }
 
 export default App;
